@@ -81,7 +81,7 @@ const HeroSection: React.FC = () => {
           </h2>
 
           <p className="text-gray-400 text-base md:text-lg leading-relaxed max-w-xl">
-            A results-driven MERN Stack Developer with 4+ years of
+            A results-driven MERN Stack Developer with 4.5+ years of
             professional experience building scalable web applications,
             RESTful APIs, and modern digital solutions. Experienced in
             developing EdTech, E-commerce, Accounting, and Cybersecurity
@@ -137,20 +137,48 @@ const HeroSection: React.FC = () => {
         </div>
 
         {/* Right Visual */}
-        <div className="hero-image flex justify-center items-center">
-          <div className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96">
+   
+{/* Right Visual */}
+<div className="hero-image flex justify-center items-center">
+  <div className="relative group">
 
-            <div className="absolute inset-0 rounded-full bg-gradient-to-tr from-blue-600 to-purple-600 blur-2xl opacity-30" />
+    {/* Background Glow */}
+    <div className="absolute -inset-5 rounded-[2rem] bg-gradient-to-tr from-blue-600 via-purple-600 to-pink-500 opacity-30 blur-2xl transition duration-700 group-hover:opacity-50" />
 
-            <div className="relative w-full h-full rounded-full border border-white/10 bg-gradient-to-br from-gray-800 to-gray-950 flex items-center justify-center overflow-hidden shadow-2xl">
-              {/* <span className="text-8xl sm:text-9xl font-bold text-transparent bg-clip-text bg-gradient-to-br from-blue-400 to-purple-500">
-                AV
-              </span> */}
-              <img src={myProfile} alt="Ashish Profile" className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-110" />
-            </div>
+    {/* Decorative Border */}
+    <div className="relative p-[2px] rounded-[2rem] bg-gradient-to-br from-blue-400/60 via-purple-500/40 to-transparent">
 
-          </div>
-        </div>
+      {/* Profile Image Container */}
+      <div className="relative w-72 h-80 sm:w-80 sm:h-96 lg:w-[390px] lg:h-[440px] overflow-hidden rounded-[calc(2rem-2px)] bg-[#17172b]">
+
+        <img
+          src={myProfile}
+          alt="Ashish Vishwakarma - Full Stack Developer"
+          className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+        />
+
+        {/* Bottom Gradient */}
+        <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#080b16]/60 to-transparent pointer-events-none" />
+
+      </div>
+    </div>
+
+    {/* Floating Tech Badge */}
+    <div className="absolute -bottom-5 -left-8 sm:-left-12 px-5 py-3 rounded-xl border border-white/10 bg-[#151a2b]/90 backdrop-blur-xl shadow-xl">
+      <p className="text-blue-400 text-xs font-medium">EXPERIENCE</p>
+      <p className="text-white text-xl font-bold">4.5+ Years</p>
+    </div>
+
+    {/* Floating Developer Badge */}
+    <div className="absolute top-8 -right-6 sm:-right-10 px-4 py-3 rounded-xl border border-white/10 bg-[#151a2b]/90 backdrop-blur-xl shadow-xl">
+      <p className="text-sm text-white font-semibold">
+        &lt;/&gt; Developer
+      </p>
+    </div>
+
+  </div>
+</div>
+
 
       </div>
     </section>
