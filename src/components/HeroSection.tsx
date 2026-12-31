@@ -157,4 +157,3 @@ const HeroSection: React.FC = () => {
 };
 
 export default HeroSection;
-yha profile imae kuch is trh se show ho rhi hai design pr image thodi jam nahi rhi kuh esa show kro jisme image proper jame ui pr
