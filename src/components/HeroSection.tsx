@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from "react";
 import Typed from "typed.js";
 import gsap from "gsap";
-import myProfile from "../assets/images/myProfile.jpg";
+// import myProfile from "../assets/images/myProfile.jpg";
 
 const HeroSection: React.FC = () => {
   const typedRef = useRef<HTMLSpanElement>(null);
@@ -142,10 +142,10 @@ const HeroSection: React.FC = () => {
             <div className="absolute inset-0 rounded-full bg-gradient-to-tr from-blue-600 to-purple-600 blur-2xl opacity-30" />
 
             <div className="relative w-full h-full rounded-full border border-white/10 bg-gradient-to-br from-gray-800 to-gray-950 flex items-center justify-center overflow-hidden shadow-2xl">
-              {/* <span className="text-8xl sm:text-9xl font-bold text-transparent bg-clip-text bg-gradient-to-br from-blue-400 to-purple-500">
+              <span className="text-8xl sm:text-9xl font-bold text-transparent bg-clip-text bg-gradient-to-br from-blue-400 to-purple-500">
                 AV
-              </span> */}
-              <img src={myProfile} alt="Ashish Profile" className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-110" />
+              </span> 
+              {/* <img src={myProfile} alt="Ashish Profile" className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-110" /> */}
             </div>
 
           </div>
